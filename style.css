@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+h1 {
+  font-family: "Roboto Slab", serif;
+  font-weight: 700;
+  margin-left: 10.86vw;
+ 
+
+  margin-top: 5.78vw;
+  margin-bottom: 0;
+  font-size: 3.93vw;
+}
+
+p {
+  width: 46.29vw;
+  font-weight: 400;
+  font-size: 1.71vw;
+}
+
+article {
+  width: 47.29vw;
+  margin-left: 8.86vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.firstslide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.cameraman {
+  width: 25vw;
+  height: 21.57vw;
+  margin-left: 5vw;
+  margin-right: 8.86vw;
+}
+
+.secondslide {
+  display: flex;
+ 
+  margin-top: 5vw;
+  width: 100%;
+}
+
+.schedule {
+  width: 60%;
+  margin-left: 10.57vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 5vw;
+margin-top: 3vw;
+}
+
+
+
+h2 {
+  font-weight: 700;
+  font-size: 1.79vw;
+}
+
+.schedule .table p {
+  width: 10.71vw;
+  font-size: 1.29vw;
+  font-weight: 400;
+}
+
+.photo2 {
+  width: 24.5vw;
+  height: 23.71vw;
+}
+.editor{
+    width: 15vw;
+    margin-left: 12vw;
+}
+
+
+
+
+
+
+ @media (min-width: 830px) and (max-width: 1400px) {
+  h1 {
+    margin-left: 5.71vw;
+    font-size: 3.21vw;
+  }
+
+  article {
+   
+    margin-left: 5.71vw;
+  }
+
+  p {
+    width: 90%;
+    font-size: 1.6vw;
+  }
+
+  .firstslide {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .cameraman {
+    width: 23.43vw;
+    height: auto;
+    margin-right: 5.71vw;
+  }
+
+  .secondslide {
+    flex-direction: row;
+    margin-left: 5.71vw;
+  }
+
+  .schedule {
+    width: 70%;
+    justify-content: space-around;
+    margin-left: 0.57vw;
+
+  
+  }
+
+  .table p {
+    font-size: 1.3vw;
+  }
+  .editor{
+    display: none;
+  }
+ .photo2 {
+  width:0vw;
+  
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 830px) and (min-width: 375px){
+
+
+  h1 {
+
+    font-size: 5vw;
+    margin-left: 10vw;
+    margin-bottom: 3vw;
+  }
+
+  .firstslide {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  article {
+    width: 90%;
+    margin-left: 0vw;
+  }
+
+  p {
+    width: 90%;
+    margin: 0 auto 3vw;
+    font-size: 3vw;
+  }
+
+  .cameraman {
+    margin: 3vw auto;
+    width: 50vw;
+    height: auto;
+  }
+
+  .secondslide {
+    flex-direction: column;
+    margin: 4vw auto;
+    align-items: center;
+  }
+
+  /* .schedule {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+  } */
+ .schedule {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   grid-template-rows: 1fr 1fr;
+   column-gap: 0vw;
+   row-gap: 0vw;
+  } 
+
+  .table {
+    margin: 2vw 0;
+    /* text-align: center; */
+  margin-bottom: 0vw;
+  }
+
+  h2 {
+    font-size: 3.5vw;
+  }
+
+  .schedule .table p {
+    font-size: 3vw;
+    width: auto;
+  }
+  .editor{
+    display: none;
+  }
+   .photo2 {
+  width:0vw;
+  height: 0vw;
+}
+}
+
+
+
+
+
+/* @media (min-width: 1400px) {
+  body {
+    max-width: 100vw;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: 3.93vw;
+    margin-left: 8.86vw;
+  }
+
+  article {
+    width: 47.29vw;
+  }
+
+  .cameraman {
+    width: 25vw;
+    height: 21.57vw;
+  }
+}  */
